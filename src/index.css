@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+#home, #vault{
+  background-image: url(./assets/home.jpg);
+  background-position: center;
+  width: 100%;
+}
